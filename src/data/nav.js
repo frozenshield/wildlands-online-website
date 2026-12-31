@@ -1,0 +1,1 @@
+export const links = [['home', 'Home'], ['news', 'News'], ['features', 'Features'], ['classes', 'Classes'], ['pets', 'Pets'], ['giants', 'Giants'], ['world', 'World'], ['media', 'Media'], ['roadmap', 'Roadmap']]

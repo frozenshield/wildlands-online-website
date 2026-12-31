@@ -1,0 +1,9 @@
+{
+  "name": "wildlands-online-website",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": { "dev": "vite", "build": "vite build", "preview": "vite preview" },
+  "dependencies": { "@fontsource/bagel-fat-one": "^5.0.0", "@fontsource/m-plus-rounded-1c": "^5.0.0", "vue": "^3.5.0" },
+  "devDependencies": { "@vitejs/plugin-vue": "^6.0.0", "vite": "^8.0.0" }
+}
