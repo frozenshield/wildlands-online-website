@@ -27,6 +27,9 @@ No design knowledge needed. All text sits in small files in `src/data/`:
 
 Pictures are in `public/img/`. A gallery picture needs two sizes: `shot-name.webp` (1800 px wide) and `shot-name-m.webp` (900 px wide).
 
+## Keep it in step with the game
+Every game update also gets a news entry in `news.js`, and new numbers or features go into `game.js` and `roadmap.js`. Show only what is really in the game.
+
 ## Put it online
 **GitHub Pages:** in the repository open Settings, Pages, and choose *GitHub Actions* as the source. Every push to `main` then publishes the site. Pages is free for public repositories.
 

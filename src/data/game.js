@@ -1,7 +1,7 @@
 export const summons = [
   { id: 'drake', name: 'Dragon Sovereign', tier: 'Divine', element: 'Flame', line: 'One of five Divine pets. Fire follows every step.' },
-  { id: 'phoenix', name: 'Phoenix Empress', tier: 'UR', element: 'Flame', line: 'Her feathers burn in a ring around the target.' },
-  { id: 'kirin', name: 'Thunder Kirin', tier: 'UR', element: 'Spark', line: 'One step, one bolt from a clear sky.' }
+  { id: 'phoenix', name: 'Phoenix Empress', tier: 'SSR', element: 'Flame', line: 'Her feathers burn in a ring around the target.' },
+  { id: 'kirin', name: 'Thunder Kirin', tier: 'SSR', element: 'Spark', line: 'One step, one bolt from a clear sky.' }
 ]
 
 export const classes = [
@@ -21,17 +21,17 @@ export const packs = [
   { id: 'common', name: 'Common', count: 16, price: '100 coins', odds: 'One of 16, 6.25% each', color: '#3aa85f' },
   { id: 'rare', name: 'Rare', count: 12, price: '500 coins', odds: 'One of 12, 8.33% each', color: '#2f86e0' },
   { id: 'sr', name: 'SR', count: 10, price: '2,000 coins', odds: 'One of 10, 10% each', color: '#9355e6' },
-  { id: 'ur', name: 'UR', count: 8, price: '300 gems', odds: 'See 3 of the 8, keep 1. Every 5th pack lets you choose from all 8', color: '#e98a12' },
-  { id: 'divine', name: 'SSR+ Divine', count: 5, price: '1,000 gems', odds: 'See 2 of the 5, keep 1. Every 5th pack lets you choose from all 5', color: '#d92c40' }
+  { id: 'ur', name: 'SSR', count: 8, price: '80 gems, ten for 720', odds: 'Rare 35%, SR 35%, SSR 30%. Ten draws hold at least one SSR', color: '#e98a12' },
+  { id: 'divine', name: 'SSR+ Divine', count: 5, price: '100 gems, ten for 900', odds: 'Rare 49%, SR 35%, SSR 15%, Divine 1%. Draw 50 without a Divine is always a random Divine', color: '#d92c40' }
 ]
 export const legends = [
   { id: 'angel', name: 'Seraph Aurelia', tier: 'Divine' }, { id: 'demon', name: 'Demon Malachar', tier: 'Divine' }, { id: 'drake', name: 'Dragon Sovereign', tier: 'Divine' }, { id: 'mecha', name: 'Omega Colossus', tier: 'Divine' }, { id: 'centaur', name: 'Celestial Centaur', tier: 'Divine' },
-  { id: 'phoenix', name: 'Phoenix Empress', tier: 'UR' }, { id: 'dragon', name: 'World Tree Dragon', tier: 'UR' }, { id: 'kirin', name: 'Thunder Kirin', tier: 'UR' }, { id: 'fox', name: 'Eclipse Fox', tier: 'UR' }, { id: 'whale', name: 'Abyss Whale', tier: 'UR' }, { id: 'serpent', name: 'Aurora Serpent', tier: 'UR' }, { id: 'griffin', name: 'Starlight Griffin', tier: 'UR' }, { id: 'mountain', name: 'Mountain Titan', tier: 'UR' }
+  { id: 'phoenix', name: 'Phoenix Empress', tier: 'SSR' }, { id: 'dragon', name: 'World Tree Dragon', tier: 'SSR' }, { id: 'kirin', name: 'Thunder Kirin', tier: 'SSR' }, { id: 'fox', name: 'Eclipse Fox', tier: 'SSR' }, { id: 'whale', name: 'Abyss Whale', tier: 'SSR' }, { id: 'serpent', name: 'Aurora Serpent', tier: 'SSR' }, { id: 'griffin', name: 'Starlight Griffin', tier: 'SSR' }, { id: 'mountain', name: 'Mountain Titan', tier: 'SSR' }
 ]
 export const giants = [
   { id: 'MossgraveGiant', name: 'Mossgrave Giant', map: 1 }, { id: 'Elderhorn', name: 'Elderhorn', map: 2 }, { id: 'DuneTyrant', name: 'Dune Tyrant', map: 3 }, { id: 'Mirelord', name: 'Mirelord', map: 4 }, { id: 'GlacierMammoth', name: 'Glacier Mammoth', map: 5 }, { id: 'ReefKraken', name: 'Reef Kraken', map: 6 }, { id: 'CinderTitan', name: 'Cinder Titan', map: 7 }, { id: 'NightmareWyrm', name: 'Nightmare Wyrm', map: 8 }, { id: 'PrismBehemoth', name: 'Prism Behemoth', map: 9 }, { id: 'ThunderGoliath', name: 'Thunder Goliath', map: 10 }, { id: 'HeavensWarden', name: "Heaven's Warden", map: 11 }
 ]
-export const book = [['250 kills', '+12 attack'], ['700 kills', '+24 attack'], ['1,000 kills', '+36 attack'], ['200 giants', '+3% critical chance']]
+export const book = [['250 kills', '+0.3% attack'], ['700 kills', '+0.6% attack'], ['1,000 kills', '+1% attack'], ['200 giants', '+3% critical chance']]
 
 export const maps = [
   { name: 'Wildlands Isle', sub: 'Where every Master begins', boss: 'Old Mossback' }, { name: 'Blossom Valley', sub: 'Pink orchards and warm wind', boss: 'World Tree Dragon' }, { name: 'Amber Canyon', sub: 'Red mesas under a burning sun', boss: 'Mountain Titan' }, { name: 'Mistfen Swamp', sub: 'Giant mushrooms in green fog', boss: 'Eclipse Fox' },
