@@ -1,6 +1,7 @@
 :root {
   --ink: #1b2a5e; --ink-soft: #53618f; --cloud: #eef7ff; --paper: #ffffff; --sky: #7cc9ff; --sun: #ffc93c; --coral: #ff5d6c; --night: #131b3f; --line: #cfe0f3;
-  --display: 'Bagel Fat One', 'Arial Rounded MT Bold', sans-serif; --body: 'M PLUS Rounded 1c', 'Segoe UI', sans-serif;
+  --ssr: #e98a12; --divine: #d92c40;
+  --display: 'Lilita One', 'Arial Rounded MT Bold', sans-serif; --body: 'Nunito', 'Segoe UI', sans-serif;
   --edge: max(20px, calc((100vw - 1180px) / 2));
 }
 * { box-sizing: border-box; }
@@ -9,19 +10,21 @@ body { margin: 0; background: var(--night); color: var(--ink); font: 500 17px/1.
 img { display: block; max-width: 100%; }
 h1, h2, h3, p, ul, ol { margin: 0; padding: 0; }
 ul, ol { list-style: none; }
-h2 { font: 400 clamp(38px, 5.4vw, 64px)/1.05 var(--display); letter-spacing: .005em; text-wrap: balance; }
-h3 { font: 400 24px/1.2 var(--display); }
+h2 { font: 400 clamp(38px, 5.4vw, 64px)/1.05 var(--display); letter-spacing: .01em; text-wrap: balance; }
+h3 { font: 400 24px/1.2 var(--display); letter-spacing: .01em; }
 button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
 a { color: inherit; }
 :focus-visible { outline: 3px solid var(--sun); outline-offset: 3px; border-radius: 6px; }
 .lead { font-size: 19px; max-width: 58ch; text-wrap: pretty; }
 /* white letters with a dark rim, the way signs are painted in the game */
-.sign { color: #fff; -webkit-text-stroke: .16em var(--ink); paint-order: stroke fill; }
+.sign { color: #fff; -webkit-text-stroke: .15em var(--ink); paint-order: stroke fill; filter: drop-shadow(0 3px 0 #1b2a5e44); }
 .section { position: relative; padding: clamp(72px, 9vw, 120px) var(--edge); isolation: isolate; overflow: hidden; }
 .section > .back { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; }
 .section > .veil { position: absolute; inset: 0; z-index: -1; }
+/* Pause endless idle animations when a section is off-screen or the tab is hidden */
+.is-paused *, .is-paused *::before, .is-paused *::after { animation-play-state: paused !important; }
 .head { display: grid; gap: 14px; margin-bottom: 40px; }
-.cta { display: inline-flex; align-items: center; justify-content: center; min-height: 54px; padding: 0 28px; border-radius: 14px; font: 400 20px/1 var(--display); text-decoration: none; background: var(--sun); color: var(--ink); border: 3px solid var(--ink); box-shadow: 0 5px 0 var(--ink); transition: transform .12s, box-shadow .12s; }
+.cta { display: inline-flex; align-items: center; justify-content: center; min-height: 54px; padding: 0 28px; border-radius: 14px; font: 400 20px/1 var(--display); letter-spacing: .015em; text-decoration: none; background: var(--sun); color: var(--ink); border: 3px solid var(--ink); box-shadow: 0 5px 0 var(--ink); transition: transform .12s, box-shadow .12s; }
 .cta:hover { transform: translateY(2px); box-shadow: 0 3px 0 var(--ink); }
 .cta:active { transform: translateY(5px); box-shadow: 0 0 0 var(--ink); }
 .cta.white { background: #fff; }
