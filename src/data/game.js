@@ -28,6 +28,12 @@ export const legends = [
   { id: 'angel', name: 'Seraph Aurelia', tier: 'Divine' }, { id: 'demon', name: 'Demon Malachar', tier: 'Divine' }, { id: 'drake', name: 'Dragon Sovereign', tier: 'Divine' }, { id: 'mecha', name: 'Omega Colossus', tier: 'Divine' }, { id: 'centaur', name: 'Celestial Centaur', tier: 'Divine' },
   { id: 'phoenix', name: 'Phoenix Empress', tier: 'SSR' }, { id: 'dragon', name: 'World Tree Dragon', tier: 'SSR' }, { id: 'kirin', name: 'Thunder Kirin', tier: 'SSR' }, { id: 'fox', name: 'Eclipse Fox', tier: 'SSR' }, { id: 'whale', name: 'Abyss Whale', tier: 'SSR' }, { id: 'serpent', name: 'Aurora Serpent', tier: 'SSR' }, { id: 'griffin', name: 'Starlight Griffin', tier: 'SSR' }, { id: 'mountain', name: 'Mountain Titan', tier: 'SSR' }
 ]
+export const mounts = [
+  { tier: 'Divine', count: 8, speed: 80, color: '#c51f35', pack: 'Divine pack: 100 gems, ten for 900. Rare 84%, SSR 15%, Divine 1%. Draw 50 without a Divine is always a random Divine.', note: '', list: [['Dawn Qilin', 'mount-DawnQilin'], ['Void Emperor', 'mount-VoidEmperor'], ['Solar Lion King', 'mount-SolarLionKing'], ['Galaxy Pegasus', 'mount-GalaxyPegasus'], ['Heavenly Gold Dragon', 'mount-HeavenlyGoldDragon'], ['Seraph Swan', 'mount-SeraphSwan'], ['Genesis Tortoise', 'mount-GenesisTortoise'], ['Astral Speeder', 'mount-AstralSpeeder']] },
+  { tier: 'SSR', count: 10, speed: 60, color: '#a85a00', pack: 'SSR pack: 80 gems, ten for 720. Rare 70%, SSR 30%. Ten draws hold at least one SSR.', note: '', list: [['Nightmare Steed', 'mount-NightmareSteed'], ['Moonlit Ninetails', 'mount-MoonlitNinetails'], ['Glacier Dragon', 'mount-GlacierDragon'], ['Storm Tiger', 'mount-StormTiger'], ['Hellfire Hound', 'mount-HellfireHound'], ['Jade Cloud Dragon', 'mount-JadeCloudDragon'], ['Prism Unicorn', 'mount-PrismUnicorn'], ['Starlight Griffin', 'pet-griffin'], ['Thunder Kirin', 'pet-kirin'], ['Phoenix Empress', 'pet-phoenix']] },
+  { tier: 'Rare', count: 15, speed: 40, color: '#2f6fd0', pack: 'Gold pack: 2,000 coins, ten for 18,000. Common 75%, Rare 25%.', note: 'Also in this group: Blossom Stag, Tidal Narwhal, Obsidian Wolf, Magma Ram and Storm Lynx.', list: [['Frost Elk', 'mount-FrostElk'], ['Snow Tiger', 'mount-SnowTiger'], ['Sunmane Lion', 'mount-SunmaneLion'], ['Jade Rhino', 'mount-JadeRhino'], ['Shadow Panther', 'mount-ShadowPanther'], ['Rose Unicorn', 'mount-RoseUnicorn'], ['Iron Warhorse', 'mount-IronWarhorse'], ['Royal Elephant', 'mount-RoyalElephant'], ['Crystal Tortoise', 'mount-CrystalTortoise'], ['Ember Salamander', 'mount-EmberSalamander']] },
+  { tier: 'Common', count: 15, speed: 25, color: '#2b7f45', pack: 'Gold pack: 2,000 coins, ten for 18,000. Common 75%, Rare 25%.', note: '', list: [['Meadow Pony', 'mount-MeadowPony'], ['Dusty Donkey', 'mount-DustyDonkey'], ['Caravan Camel', 'mount-CaravanCamel'], ['Stripe Runner', 'mount-StripeRunner'], ['Forest Doe', 'mount-ForestDoe'], ['Cliff Goat', 'mount-CliffGoat'], ['Woolly Sheep', 'mount-WoollySheep'], ['Bristle Boar', 'mount-BristleBoar'], ['Clover Bull', 'mount-CloverBull'], ['Honey Bear', 'mount-HoneyBear'], ['Ink Panda', 'mount-InkPanda'], ['Mossy Tortoise', 'mount-MossyTortoise'], ['Timber Wolf', 'mount-TimberWolf'], ['Russet Fox', 'mount-RussetFox'], ['Sand Gecko', 'mount-SandGecko']] }
+]
 export const giants = [
   { id: 'MossgraveGiant', name: 'Mossgrave Giant', map: 1 }, { id: 'Elderhorn', name: 'Elderhorn', map: 2 }, { id: 'DuneTyrant', name: 'Dune Tyrant', map: 3 }, { id: 'Mirelord', name: 'Mirelord', map: 4 }, { id: 'GlacierMammoth', name: 'Glacier Mammoth', map: 5 }, { id: 'ReefKraken', name: 'Reef Kraken', map: 6 }, { id: 'CinderTitan', name: 'Cinder Titan', map: 7 }, { id: 'NightmareWyrm', name: 'Nightmare Wyrm', map: 8 }, { id: 'PrismBehemoth', name: 'Prism Behemoth', map: 9 }, { id: 'ThunderGoliath', name: 'Thunder Goliath', map: 10 }, { id: 'HeavensWarden', name: "Heaven's Warden", map: 11 }
 ]
@@ -46,23 +52,24 @@ export const features = [
     ['auto', 'Auto quest and auto battle', 'Tap the quest and your Master walks there and fights. Take over any time with the stick.'],
     ['raid', 'World bosses', 'Everyone on the server fights one boss together, every day at noon and 9 PM Manila time.'],
     ['dungeon', 'Team dungeon', 'Two to four players, five waves, two runs a day.'],
-    ['vault', 'Gear dungeon', 'Go in alone. Ten tiers, and the only place where Master equipment drops.'],
+    ['vault', 'Gear dungeon', 'Go in alone. Ten tiers, and the best place for Master equipment.'],
+    ['portal', 'Gold portal', 'Five minutes, forty enemies in every wave, double gold. It costs gems, and the clock stops when you step out.'],
     ['tower', 'Tower of 1,000 floors', 'An elite every 5 floors, a boss every 10, a Divine every 100.'],
     ['duel', 'Live duels', 'Fight another Master with a similar rating.'],
     ['war', 'Guild war', 'Up to eight guilds, three crystals, fifteen minutes. Every day at 8 PM Manila time.'],
     ['honor', 'PK zones and medals', 'Risky regions on the higher maps. Win medals and climb the Gladiator ranks.'] ] },
   { group: 'Grow', items: [
-    ['gear', 'Nine equipment slots', 'For your Master and for every pet. Upgrade to +13 and fill six gem sockets in each piece.'],
+    ['gear', 'Nine equipment slots', 'For your Master and for every pet. From +9 every upgrade adds a stronger aura and an extra bonus, up to the six blades of light at +13.'],
     ['evolve', 'Pet evolution', 'Collect stars and essence, then evolve a pet into a stronger form.'],
     ['book', 'Monster book', 'Every monster you defeat counts toward a bonus that lasts forever.'],
     ['wardrobe', 'Costumes with stats', 'Win them with medals or buy them with gems. Unlocked ones keep helping.'],
-    ['mounts', 'Mounts', 'Ride a wolf, a griffin or a phoenix. Saddle up anywhere outdoors.'],
+    ['mounts', 'Mounts', '48 of them, from a meadow pony to a dragon of gold. Saddle up anywhere outdoors.'],
     ['pass', 'Season pass', 'Four weeks of rewards for what you already do.'] ] },
   { group: 'Live', items: [
     ['garden', 'Garden', 'Eight crops that keep growing while you are away, and six recipes to brew.'],
     ['farm', 'Build a house', 'Find blueprints, gather materials and build a home others can visit.'],
     ['fish', 'Fishing', 'Forty-four fish across eleven maps, from common to legendary.'],
-    ['market', 'Market and trading', 'Sell to everyone, or trade face to face with a double check.'],
+    ['market', 'Market and trading', 'No equipment is bound. Sell your +12 sword to everyone, or trade face to face with a double check.'],
     ['social', 'Party, guild and chat', 'Party up to four, grow a guild, talk to the world or whisper.'],
     ['daily', 'Daily gifts and missions', 'One gift a day. A missed day never resets your row.'] ] }
 ]
